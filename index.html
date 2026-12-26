@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mental Health Signal: explore student digital habits and wellness patterns with machine learning.">
+  <title>Mental Health Signal | Student Wellness Analytics</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+          <rect width="40" height="40" rx="12" class="logo-bg"/>
+          <path d="M7 22h7l3-9 6 16 3-7h7" class="logo-line"/>
+        </svg>
+        <span>Mental Health Signal</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#analytics" class="nav-link">Analytics</a>
+        <a href="#how" class="nav-link">How It Works</a>
+        <a href="#assessment" class="btn btn-primary btn-sm">Get Started</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home">
+      <div class="blobs" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="pill hero-anim">Student Wellness Analytics</p>
+          <h1 class="hero-anim">Mental Health <span>Signal</span></h1>
+          <p class="hero-sub hero-anim">Understand your digital habits. Explore your wellness patterns. Make informed decisions.</p>
+          <div class="hero-buttons hero-anim">
+            <a href="#assessment" class="btn btn-primary">Check Your Wellness</a>
+            <a href="#analytics" class="btn btn-ghost">Explore Analytics</a>
+          </div>
+          <ul class="hero-facts hero-anim">
+            <li><strong data-count="12">12</strong><span>inputs analysed</span></li>
+            <li><strong data-count="3">3</strong><span>short steps</span></li>
+            <li><strong data-count="5">5</strong><span>visual insights</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art hero-anim">
+          <div class="art-card">
+            <div class="lottie" id="heroLottie" aria-hidden="true"></div>
+            <svg class="art-figure" viewBox="0 0 320 300" role="img" aria-label="Illustration of a person sitting calmly in meditation">
+              <circle cx="160" cy="78" r="34" class="f-skin"/>
+              <path d="M126 74c0-26 16-40 36-40 24 0 36 18 32 42-8-14-20-20-32-22-10 12-22 18-36 20z" class="f-hair"/>
+              <path d="M146 84q4 4 8 0M168 84q4 4 8 0M153 97q8 6 16 0" class="f-line"/>
+              <path d="M112 214c0-58 18-94 48-94s48 36 48 94z" class="f-shirt"/>
+              <path d="M122 146c-24 20-36 46-46 66M198 146c24 20 36 46 46 66" class="f-arm"/>
+              <path d="M62 236c24-32 66-34 98-12 32-22 74-20 98 12-30 26-166 26-196 0z" class="f-legs"/>
+              <circle cx="76" cy="214" r="9" class="f-skin"/>
+              <circle cx="244" cy="214" r="9" class="f-skin"/>
+              <path d="M42 262c-4-30 8-52 28-60 4 26-6 48-28 60zM278 262c4-30-8-52-28-60-4 26 6 48 28 60z" class="f-leaf"/>
+              <ellipse cx="160" cy="268" rx="124" ry="9" class="f-shadow"/>
+            </svg>
+          </div>
+          <div class="float-chip chip-1" aria-hidden="true">🌙 Sleep</div>
+          <div class="float-chip chip-2" aria-hidden="true">📱 Screen time</div>
+          <div class="float-chip chip-3" aria-hidden="true">🏃 Activity</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Assessment ===== -->
+    <section class="section" id="assessment">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Assessment</p>
+          <h2>Check your wellness</h2>
+          <p>Answer three short sections about your typical day.</p>
+        </div>
+
+        <div class="form-card reveal">
+          <div class="progress">
+            <div class="progress-track" role="progressbar" id="progressBar" aria-label="Form completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p class="progress-text"><span id="progressLabel">Step 1 of 3</span><span id="progressPercent">0% complete</span></p>
+            <ol class="step-tabs">
+              <li class="step-tab active">Student Profile</li>
+              <li class="step-tab">Academic &amp; Digital</li>
+              <li class="step-tab">Lifestyle &amp; Wellness</li>
+            </ol>
+          </div>
+
+          <form id="assessmentForm" novalidate>
+            <fieldset class="form-step active" data-step="0">
+              <legend>Student Profile</legend>
+              <div class="fields">
+                <div class="field">
+                  <label for="age">Age</label>
+                  <input type="number" id="age" name="age" min="10" max="100" step="1" inputmode="numeric" placeholder="e.g. 22">
+                  <p class="error" id="age-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="gender">Gender</label>
+                  <select id="gender" name="gender"></select>
+                  <p class="error" id="gender-error" aria-live="polite"></p>
+                </div>
+                <div class="field full">
+                  <label for="country">Country</label>
+                  <select id="country" name="country"></select>
+                  <p class="error" id="country-error" aria-live="polite"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-step" data-step="1">
+              <legend>Academic and Digital Habits</legend>
+              <div class="fields">
+                <div class="field">
+                  <label for="academic_level">Academic Level</label>
+                  <select id="academic_level" name="academic_level"></select>
+                  <p class="error" id="academic_level-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="most_used_platform">Most Used Platform</label>
+                  <select id="most_used_platform" name="most_used_platform"></select>
+                  <p class="error" id="most_used_platform-error" aria-live="polite"></p>
+                </div>
+                <div class="field full">
+                  <label for="purpose_of_use">Primary Purpose of Use</label>
+                  <select id="purpose_of_use" name="purpose_of_use"></select>
+                  <p class="error" id="purpose_of_use-error" aria-live="polite"></p>
+                </div>
+                <div class="field full">
+                  <label for="avg_daily_usage_hours">Average Daily Usage Hours <output for="avg_daily_usage_hours"></output></label>
+                  <input type="range" id="avg_daily_usage_hours" name="avg_daily_usage_hours" min="0" max="24" step="0.1" value="4">
+                  <p class="error" id="avg_daily_usage_hours-error" aria-live="polite"></p>
+                </div>
+                <div class="field full">
+                  <label for="daily_unlocks">Daily Unlocks</label>
+                  <input type="number" id="daily_unlocks" name="daily_unlocks" min="0" max="1000" step="1" inputmode="numeric" placeholder="e.g. 60">
+                  <p class="error" id="daily_unlocks-error" aria-live="polite"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-step" data-step="2">
+              <legend>Lifestyle and Wellness</legend>
+              <div class="fields">
+                <div class="field full">
+                  <label for="study_hours">Study Hours (per day) <output for="study_hours"></output></label>
+                  <input type="range" id="study_hours" name="study_hours" min="0" max="24" step="0.1" value="4">
+                  <p class="error" id="study_hours-error" aria-live="polite"></p>
+                </div>
+                <div class="field full">
+                  <label for="physical_activity_hours">Physical Activity Hours (per day) <output for="physical_activity_hours"></output></label>
+                  <input type="range" id="physical_activity_hours" name="physical_activity_hours" min="0" max="24" step="0.1" value="1">
+                  <p class="error" id="physical_activity_hours-error" aria-live="polite"></p>
+                </div>
+                <div class="field full">
+                  <label for="sleep_hours_per_night">Sleep Hours Per Night <output for="sleep_hours_per_night"></output></label>
+                  <input type="range" id="sleep_hours_per_night" name="sleep_hours_per_night" min="0" max="24" step="0.1" value="7">
+                  <p class="error" id="sleep_hours_per_night-error" aria-live="polite"></p>
+                </div>
+                <div class="field full">
+                  <span class="label" id="stressLabel">Stress Level</span>
+                  <div class="segmented" id="stressGroup" role="radiogroup" aria-labelledby="stressLabel"></div>
+                  <p class="error" id="stress_level-error" aria-live="polite"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="form-alert" id="formAlert" role="alert" hidden></div>
+
+            <div class="form-nav">
+              <button type="button" class="btn btn-ghost" id="prevBtn" hidden>Back</button>
+              <button type="button" class="btn btn-primary" id="nextBtn">Continue</button>
+              <button type="submit" class="btn btn-primary" id="submitBtn" hidden>Get My Score</button>
+            </div>
+          </form>
+
+          <div class="loading" id="loading" role="status" aria-live="polite" hidden>
+            <div class="loading-art">
+              <div class="spinner" id="spinner"></div>
+              <div class="lottie" id="loadingLottie" aria-hidden="true"></div>
+            </div>
+            <p>Analysing your inputs…</p>
+          </div>
+        </div>
+
+        <!-- ===== Results ===== -->
+        <div class="result-card" id="results" tabindex="-1" hidden>
+          <div class="result-score">
+            <p class="eyebrow">Model prediction</p>
+            <div class="ring">
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="86" class="ring-bg"/>
+                <circle cx="100" cy="100" r="86" class="ring-fg" id="ringFg"/>
+              </svg>
+              <div class="ring-text">
+                <strong id="scoreValue">0.00</strong>
+                <span id="scoreScale">out of 10</span>
+              </div>
+            </div>
+            <p class="result-title">Predicted mental health score</p>
+            <p class="muted small">A model estimate, not a medical diagnosis.</p>
+            <p class="range-note" id="rangeNote" hidden></p>
+          </div>
+          <div class="result-tips">
+            <h3>General wellness suggestions</h3>
+            <p class="muted small">Based on the answers you entered, not on the score.</p>
+            <ul id="suggestions"></ul>
+            <div class="result-actions">
+              <a href="#analytics" class="btn btn-primary">See my analytics</a>
+              <button type="button" class="btn btn-ghost" id="restartBtn">Start again</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Analytics ===== -->
+    <section class="section section-alt" id="analytics">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Analytics</p>
+          <h2>Your daily patterns</h2>
+          <p>Charts are drawn only from the answers you submit. No history or population averages are added.</p>
+        </div>
+
+        <div class="empty-state reveal" id="emptyState">
+          <p><strong>No data yet.</strong> Complete the assessment to see your dashboard.</p>
+          <a href="#assessment" class="btn btn-primary">Start the assessment</a>
+        </div>
+
+        <div id="dashboard" hidden>
+          <div class="stats">
+            <article class="stat"><span>Screen time</span><strong><b id="statScreen">0</b> h</strong></article>
+            <article class="stat"><span>Sleep</span><strong><b id="statSleep">0</b> h</strong></article>
+            <article class="stat"><span>Study</span><strong><b id="statStudy">0</b> h</strong></article>
+            <article class="stat"><span>Daily unlocks</span><strong><b id="statUnlocks">0</b></strong></article>
+          </div>
+
+          <div class="charts">
+            <article class="chart-card">
+              <h3>Daily screen time</h3>
+              <p class="muted small">Share of a 24-hour day</p>
+              <div class="chart-box"><canvas id="screenChart" role="img" aria-label="Screen time compared with the rest of the day"></canvas></div>
+            </article>
+            <article class="chart-card">
+              <h3>Sleep vs study</h3>
+              <p class="muted small">Hours per day</p>
+              <div class="chart-box"><canvas id="sleepStudyChart" role="img" aria-label="Sleep hours compared with study hours"></canvas></div>
+            </article>
+            <article class="chart-card">
+              <h3>Physical activity</h3>
+              <p class="muted small" id="activityNote">Hours per day</p>
+              <div class="chart-box"><canvas id="activityChart" role="img" aria-label="Physical activity hours"></canvas></div>
+            </article>
+            <article class="chart-card">
+              <h3>Daily unlocks</h3>
+              <p class="muted small" id="unlockNote">Unlocks per day</p>
+              <div class="chart-box"><canvas id="unlockChart" role="img" aria-label="Daily phone unlocks"></canvas></div>
+            </article>
+            <article class="chart-card wide">
+              <h3>Lifestyle overview</h3>
+              <p class="muted small">Hours per day. Activities can overlap, so they may not add up to 24.</p>
+              <div class="chart-box"><canvas id="overviewChart" role="img" aria-label="Screen, study, sleep and activity hours"></canvas></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== How it works ===== -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">How It Works</p>
+          <h2>Three simple steps</h2>
+        </div>
+        <ol class="how-grid">
+          <li class="how-card reveal"><span class="how-num">1</span><h3>Enter student information</h3><p>Share your profile, academic and digital habits, and daily lifestyle.</p></li>
+          <li class="how-card reveal"><span class="how-num">2</span><h3>Machine Learning analyzes the submitted features</h3><p>Your 12 answers are sent to the FastAPI service, where the trained model processes them.</p></li>
+          <li class="how-card reveal"><span class="how-num">3</span><h3>Explore the model-generated score</h3><p>Review the score, general suggestions and charts of your own answers.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section section-alt" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <p class="eyebrow">About</p>
+          <h2>A clearer view of student wellbeing</h2>
+          <p>Mental Health Signal uses machine learning to explore how student lifestyle, digital habits and wellness indicators relate to a predicted mental health score.</p>
+          <p>It is built for learning and self-reflection: notice your patterns, ask questions about them and decide what you might like to change.</p>
+        </div>
+        <aside class="notice reveal">
+          <h3>This is not a medical diagnosis</h3>
+          <p>The score is a statistical estimate from a limited set of answers. It cannot detect, confirm or rule out any condition.</p>
+          <p>If you are struggling, please talk to a doctor, counsellor or someone you trust. In India you can call Tele-MANAS on <a href="tel:14416">14416</a>. If you are in immediate danger, contact your local emergency number.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Mental Health Signal</h4>
+        <p>A student wellness analytics project exploring digital habits and lifestyle indicators.</p>
+      </div>
+      <div>
+        <h4>Technology</h4>
+        <p>HTML5, CSS3, JavaScript, FastAPI, Machine Learning, Chart.js, GSAP and Lottie.</p>
+      </div>
+      <div>
+        <h4>Privacy</h4>
+        <p>Your answers are sent to the prediction service only when you submit. This page does not save them; only your theme choice is stored in your browser.</p>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> Mental Health Signal. For educational use.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

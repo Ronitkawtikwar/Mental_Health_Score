@@ -4,7 +4,7 @@
    CONFIG — matches main.py and the training notebook
    ========================================================= */
 const CONFIG = {
-  apiUrl: "http://127.0.0.1:8000/predict",
+  apiUrl: "https://mental-health-score-hvxm.onrender.com",
   timeoutMs: 20000,
   // Scale used by the ring and the "out of" label.
   scoreMax: 10,

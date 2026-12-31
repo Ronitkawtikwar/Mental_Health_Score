@@ -4,8 +4,8 @@
    CONFIG — matches main.py and the training notebook
    ========================================================= */
 const CONFIG = {
-  apiUrl: "https://mental-health-score-hvxm.onrender.com",
-  timeoutMs: 20000,
+  apiUrl: "https://mental-health-score-hvxm.onrender.com/predict",
+  timeoutMs: 240000,
   // Scale used by the ring and the "out of" label.
   scoreMax: 10,
   // Dropdown values are sent to the API exactly as written here (see StudentData in main.py).
@@ -290,13 +290,19 @@ async function requestPrediction(payload) {
   try {
     let response;
     try {
+      console.log("API URL:", CONFIG.apiUrl);
+console.log("Timeout:", CONFIG.timeoutMs);
+console.log("Sending payload:", payload);
       response = await fetch(CONFIG.apiUrl, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
         signal: controller.signal
       });
-    } catch (error) {
+      console.log("Response status:", response.status);
+console.log("Response received:", response);
+    } 
+    catch (error) {
       if (error.name === "AbortError") throw new Error("The server took too long to respond. Please try again.");
       throw new Error("Could not reach the prediction server. Check that FastAPI is running on http://127.0.0.1:8000 and that CORS allows this page.");
     }
